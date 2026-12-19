@@ -26,7 +26,9 @@
         "backgroundColor": "#1B1B3A"
       },
       "edgeToEdgeEnabled": true,
-      "permissions": ["android.permission.VIBRATE"],
+      "permissions": [
+        "android.permission.VIBRATE"
+      ],
       "blockedPermissions": [
         "android.permission.RECORD_AUDIO",
         "android.permission.READ_EXTERNAL_STORAGE",
@@ -58,6 +60,10 @@
         }
       ]
     ],
-    "extra": {}
+    "extra": {
+      "eas": {
+        "projectId": "4c9b88ca-0fe7-4163-ad9a-58e2eebc12f4"
+      }
+    }
   }
 }
